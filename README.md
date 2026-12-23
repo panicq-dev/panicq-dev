@@ -20,8 +20,8 @@
 > Veja alguns dos projetos que realizei recentemente!
 
 - **[Desafio Itaú](https://github.com/panicq-dev/desafio-itau)** — Desenvolvimento de uma Web API em C#, acompanho de testes unitários dedicado ao projeto utilizando **xUnit** (`xUnitDesafioItau`).
-- **[Desafio PicPay](https://github.com/panicq-dev/picpay-challenge)** — Implementação de serviços e regras de negócio para construção de um sistema de transação bancária, utilizando conceitos de Web Api, testes unitários com xUnit, Mock e Docker.
-- **[Auth Service](https://github.com/panicq-dev/auth-api)** — Construção de uma robusta solução focada em autenticação, autorização e endpoint de segurança.
+- **[Desafio PicPay](https://github.com/panicq-dev/desafio-picpay)** — Implementação de serviços e regras de negócio para construção de um sistema de transação bancária, utilizando conceitos de Web Api, testes unitários com xUnit, Mock e Docker.
+- **[Auth Service](https://github.com/panicq-dev/auth-system)** — Construção de uma robusta solução focada em autenticação, autorização e endpoint de segurança.
 
 ### Fale comigo!
 
@@ -39,6 +39,6 @@
 
 ### Recrutador?
 > [!NOTE]  
-> <a href="https://#/drive/folders/#?#" download>Baixe meu currículo</a>
+> <a href="https://panicq-dev.github.io/meu-portfolio/">Conheça meu portfólio</a>
 
 <img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=6b21a8&height=120&section=footer" alt="footer"/>
